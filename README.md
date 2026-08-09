@@ -19,7 +19,6 @@ language and additional experience with C++ and Java.
 - Student Schedule Stress Level Checker
 - Asteroid Mining Run
 - Scratch 3D Renderer
-- Geometry Dash Modding Contributions
 
 ## Current Interests
 I'm especially interested in game development, software engineering,
